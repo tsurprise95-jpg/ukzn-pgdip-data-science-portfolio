@@ -1,0 +1,6 @@
+service_id,service_name,sla_target_days,category
+SRV-10,Diplomatic Visa Issuance,5,Consular
+SRV-20,Passport Renewal,14,Civic Services
+SRV-30,Bilateral Trade Facilitation,21,Economic Diplomacy
+SRV-40,Document Legalization & Apostille,3,Authentication
+SRV-50,Emergency Citizen Assistance,1,Consular
